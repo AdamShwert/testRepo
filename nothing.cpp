@@ -1,1 +1,1 @@
-#define	FOO			BAR			// Baz asdfasdgsadgasdg asdfasdfadsf
+#define FOO BAR // Baz asdfasdgsadgasdg asdfasdfadsf
