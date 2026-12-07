@@ -1,5 +1,6 @@
-# testRepo
-yeah
+#  testRepo
+This repository is used to test GitHub pull request workflows.
+It includes examples for comparing formatting and content changes.
 
 
 ## yeah
